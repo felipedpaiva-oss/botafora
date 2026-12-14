@@ -60,7 +60,7 @@ window.ITENS = [
   { id: "fogao", status: "vendido", nome: "Fogão Consul 4 Bocas CFO4NAR com Mesa de Inox, Acendimento Automático e Design Frente Única Bivolt - Inox", preco: 595, disponivelEm: "2026-12-18", loja: "https://www.casasbahia.com.br/fogao-consul-4-bocas-cfo4nar-com-mesa-de-inox-acendimento-automatico-e-design-frente-unica-bivolt-inox/p/6460227",
     obs: "Em ótimo estado, sem defeito aparente.\n4 bocas (1 grande e 3 médias), mesa de inox, acendimento automático, forno de 58 litros com porta de vidro temperado e tampa de vidro temperado. Bivolt.\nMedidas: 51,8 cm (L) × 96 cm (A) × 60,3 cm (P). Peso: 23,5 kg.\nTemos a NF.",
     midia: ["01.jpg", "02.mp4", "03.jpg", "04.jpg", "05.jpg", "06.jpg", "07.jpg", "08.jpg"].map(f => "midia/fogao/" + f) },
-  { id: "mesa-cadeiras", nome: "Conjunto de jantar: mesa redonda 135 cm Nuance + 4 cadeiras estofadas Drop", preco: 1790, disponivelEm: null,
+  { id: "mesa-cadeiras", nome: "Conjunto de jantar: mesa redonda 135 cm Nuance + 4 cadeiras estofadas Drop", preco: 1490, disponivelEm: null,
     midia: [
       ...["01.jpg", "02.mp4", "03.jpg", "04.jpg", "05.jpg", "06.jpg", "07.jpg", "08.jpg", "09.jpg", "10.jpg", "11.jpg"].map(f => "midia/mesa-cadeiras/" + f),
       ...["01.jpg", "02.mp4", "03.jpg", "04.jpg"].map(f => "midia/mesa-redonda/" + f),
